@@ -3,7 +3,7 @@
  "package": "ziamath",
  "version": "1.0.0",
  "title": "مكتبة ziamath للغة APL",
- "description": "مكتبة ziamath للغة APL. كلمات عربية للغة APL تلف حزمة ziamath.",
+ "description": "تحويل صيغ LaTeX وMathML إلى SVG بأسماء عربية: الصيغ والرموز.",
  "entry": "ziamath_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
